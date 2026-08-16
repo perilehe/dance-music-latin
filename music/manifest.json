@@ -1,0 +1,203 @@
+{
+  "category": "拉丁组合",
+  "tracks": [
+    {
+      "id": "3028",
+      "title": "Funk",
+      "filename": "Funk_3028.mp3",
+      "size": 2586865,
+      "bpm": 172,
+      "section": 4,
+      "intro_beats": 8,
+      "category": "牛仔",
+      "category_abbr": "J"
+    },
+    {
+      "id": "5904",
+      "title": "Hey hey hey",
+      "filename": "Hey hey hey_5904.mp3",
+      "size": 2211538,
+      "bpm": 172,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "牛仔",
+      "category_abbr": "J"
+    },
+    {
+      "id": "1143",
+      "title": "Jive--Royals",
+      "filename": "Jive--Royals_1143.mp3",
+      "size": 3161141,
+      "bpm": 172,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "牛仔",
+      "category_abbr": "J"
+    },
+    {
+      "id": "15664",
+      "title": "Savage Love",
+      "filename": "Savage Love_15664.mp3",
+      "size": 2547577,
+      "bpm": 160,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "牛仔",
+      "category_abbr": "J"
+    },
+    {
+      "id": "4905",
+      "title": "savage love",
+      "filename": "savage love_4905.mp3",
+      "size": 2471926,
+      "bpm": 172,
+      "section": 4,
+      "intro_beats": 8,
+      "category": "牛仔",
+      "category_abbr": "J"
+    },
+    {
+      "id": "1169",
+      "title": "嘟嘟嘟比嘟比嘟 Letkiss",
+      "filename": "嘟嘟嘟比嘟比嘟 Letkiss_1169.mp3",
+      "size": 3069608,
+      "bpm": 174,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "牛仔",
+      "category_abbr": "J"
+    },
+    {
+      "id": "4491",
+      "title": "天_涯",
+      "filename": "天_涯_4491.mp3",
+      "size": 2997719,
+      "bpm": 120,
+      "section": 4,
+      "intro_beats": 4,
+      "category": "牛仔",
+      "category_abbr": "J"
+    },
+    {
+      "id": "2767",
+      "title": "慢速牛仔练习曲 Free Jump",
+      "filename": "慢速牛仔练习曲 Free Jump_2767.mp3",
+      "size": 2287188,
+      "bpm": 119,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "牛仔",
+      "category_abbr": "J"
+    },
+    {
+      "id": "15593",
+      "title": "Kim Kardashian",
+      "filename": "Kim Kardashian_15593.mp3",
+      "size": 2654992,
+      "bpm": 100,
+      "section": 4,
+      "intro_beats": 2,
+      "category": "桑巴",
+      "category_abbr": "S"
+    },
+    {
+      "id": "15663",
+      "title": "Samba Para Ti",
+      "filename": "Samba Para Ti_15663.mp3",
+      "size": 3147205,
+      "bpm": null,
+      "section": null,
+      "intro_beats": null,
+      "category": "桑巴",
+      "category_abbr": "S"
+    },
+    {
+      "id": "5891",
+      "title": "Samba rhythm",
+      "filename": "Samba rhythm_5891.mp3",
+      "size": 2293458,
+      "bpm": 102,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "桑巴",
+      "category_abbr": "S"
+    },
+    {
+      "id": "4904",
+      "title": "Shaky Shaky",
+      "filename": "Shaky Shaky_4904.mp3",
+      "size": 1546983,
+      "bpm": 102,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "桑巴",
+      "category_abbr": "S"
+    },
+    {
+      "id": "1112",
+      "title": "Shape Of You (Samba 51bpm)",
+      "filename": "Shape Of You (Samba 51bpm)_1112.mp3",
+      "size": 2581014,
+      "bpm": 102,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "桑巴",
+      "category_abbr": "S"
+    },
+    {
+      "id": "4791",
+      "title": "oppressing sensation",
+      "filename": "oppressing sensation_4791.mp3",
+      "size": 2827609,
+      "bpm": 102,
+      "section": 4,
+      "intro_beats": 4,
+      "category": "桑巴",
+      "category_abbr": "S"
+    },
+    {
+      "id": "2555",
+      "title": "抖音超火好听桑巴曲Way Back Home",
+      "filename": "抖音超火好听桑巴曲Way Back Home_2555.mp3",
+      "size": 3458728,
+      "bpm": 100,
+      "section": 4,
+      "intro_beats": 0,
+      "category": "桑巴",
+      "category_abbr": "S"
+    },
+    {
+      "id": "1948",
+      "title": "Spanish Gipsy Dance",
+      "filename": "Spanish Gipsy Dance_1948.mp3",
+      "size": 2059818,
+      "bpm": 117,
+      "section": 4,
+      "intro_beats": 4,
+      "category": "斗牛",
+      "category_abbr": "P"
+    },
+    {
+      "id": "3321",
+      "title": "Spanish Gipsy Dance 3段",
+      "filename": "Spanish Gipsy Dance 3段_3321.mp3",
+      "size": 2118332,
+      "bpm": 118,
+      "section": 4,
+      "intro_beats": 8,
+      "category": "斗牛",
+      "category_abbr": "P"
+    },
+    {
+      "id": "4643",
+      "title": "Spanish gypsy dance",
+      "filename": "Spanish gypsy dance_4643.mp3",
+      "size": 2100739,
+      "bpm": null,
+      "section": null,
+      "intro_beats": null,
+      "category": "斗牛",
+      "category_abbr": "P"
+    }
+  ]
+}
